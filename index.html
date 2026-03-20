@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jakuubkoo.me - Jakub's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fixed Nav -->
+    <nav class="nav">
+        <div class="nav-content">
+            <a href="#" class="nav-logo">jakuubkoo.me</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#stack" class="nav-link">Stack</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#timeline" class="nav-link">Journey</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-noise"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-glow">Jakub</span>
+            </h1>
+            <p class="hero-tagline">
+                <span class="tagline-text"></span>
+                <span class="cursor">|</span>
+            </p>
+            <div class="hero-location">
+                <span class="flag">🇨🇿</span>
+                <span>Prague</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View work</a>
+                <a href="#contact" class="btn btn-secondary">Get in touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2 class="section-title">About</h2>
+            <p class="about-text">
+                Hey, I'm Jakub. I build backend systems that move fast and don't break. By day, 
+                I'm deep in PHP/Symfony land working on trading platforms, dashboards, and automation 
+                tools that handle serious load. By night, I'm tinkering with side projects — usually 
+                something involving AI, trading bots, or finding new ways to overengineer simple things.
+                <br><br>
+                Based in Prague, remotely everywhere. Always happy to talk about clean architecture, 
+                market microstructure, or why your Docker container won't start.
+            </p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number">5+</h3>
+                    <p class="stat-label">Years Coding</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">20+</h3>
+                    <p class="stat-label">Projects Shipped</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">∞</h3>
+                    <p class="stat-label">Coffees / Week</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stack -->
+    <section class="stack" id="stack">
+        <div class="stack-content">
+            <h2 class="section-title">Tech Stack</h2>
+            <div class="stack-grid">
+                <div class="stack-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">Symfony</span>
+                        <span class="tech-tag">Doctrine ORM</span>
+                        <span class="tech-tag">REST API</span>
+                        <span class="tech-tag">WebSockets</span>
+                        <span class="tech-tag">JWT</span>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3 class="category-title">Infrastructure</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Linux</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Traefik</span>
+                        <span class="tech-tag">Nginx</span>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">shadcn/ui</span>
+                        <span class="tech-tag">TypeScript</span>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3 class="category-title">Trading &amp; AI</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pine Script v5</span>
+                        <span class="tech-tag">MetaTrader 5</span>
+                        <span class="tech-tag">ML/AI</span>
+                        <span class="tech-tag">n8n</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+        <div class="projects-content">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Pryvora - Public -->
+                <div class="project-card fade-up">
+                    <div class="project-status public">Public</div>
+                    <h3 class="project-title">Pryvora</h3>
+                    <p class="project-description">
+                        Self-hosted, privacy-first personal management platform that securely organizes tasks, notes, 
+                        calendar events and email workflows. Not a simple todo app — it's a central control panel 
+                        for personal data designed to replace scattered tools with a single private system.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tech-tag">Symfony</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+                    <a href="https://github.com/jakuubkoo/pryvora" class="project-link" target="_blank">Check it out on GitHub</a>
+                </div>
+                
+                <!-- Private Projects Info -->
+                <div class="project-card fade-up private-info">
+                    <div class="project-status wip">Private Work</div>
+                    <h3 class="project-title">Trading Dashboards</h3>
+                    <p class="project-description">
+                        I build a lot of stuff I can't share publicly — real-time trading interfaces, 
+                        market data visualizations, and automation tools. These projects 
+                        teach me the most but live behind NDAs or private repos.
+                    </p>
+                    <p class="project-description" style="margin-top: 1rem; color: var(--text-muted);">
+                        Always happy to discuss the technical details in person.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline" id="timeline">
+        <div class="timeline-content">
+            <h2 class="section-title">My Journey</h2>
+            <div class="timeline-grid">
+                <div class="timeline-item fade-up">
+                    <span class="timeline-date">2018-2019</span>
+                    <h3 class="timeline-title">Java Beginnings</h3>
+                    <p class="timeline-description">
+                        Started programming with Java. Learned OOP, data structures, and the basics 
+                        of software development. Built console apps and simple desktop tools. 
+                        Discovered that semicolons matter — a lot.
+                    </p>
+                    <div class="timeline-tech">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">OOP</span>
+                        <span class="tech-tag">Git</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-up">
+                    <span class="timeline-date">2020-2021</span>
+                    <h3 class="timeline-title">PHP Discovery</h3>
+                    <p class="timeline-description">
+                        Switched to PHP and fell in love with web development. Built my first 
+                        real web apps, APIs, and learned about MVC architecture. PHP made it 
+                        easy to ship things fast — and I shipped a lot.
+                    </p>
+                    <div class="timeline-tech">
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">REST APIs</span>
+                        <span class="tech-tag">Linux</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-up">
+                    <span class="timeline-date">2022-2023</span>
+                    <h3 class="timeline-title">Symfony &amp; Professional Backend</h3>
+                    <p class="timeline-description">
+                        Dived deep into Symfony framework. Learned about clean architecture, 
+                        Doctrine ORM, and building scalable backend systems. Started working 
+                        on enterprise projects and trading platforms.
+                    </p>
+                    <div class="timeline-tech">
+                        <span class="tech-tag">Symfony</span>
+                        <span class="tech-tag">Doctrine</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Redis</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-up">
+                    <span class="timeline-date">2024-2025</span>
+                    <h3 class="timeline-title">Trading Systems &amp; Real-time Tech</h3>
+                    <p class="timeline-description">
+                        Got into trading infrastructure. Built dashboards, real-time data pipelines, 
+                        and automation tools. Learned that milliseconds matter and the market 
+                        doesn't forgive slow code.
+                    </p>
+                    <div class="timeline-tech">
+                        <span class="tech-tag">WebSockets</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">MetaTrader 5</span>
+                        <span class="tech-tag">Python</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item current fade-up">
+                    <span class="timeline-date">2026-Now</span>
+                    <h3 class="timeline-title">AI/ML &amp; Pryvora</h3>
+                    <p class="timeline-description">
+                        Currently exploring ML for trading and building AI-driven automation. 
+                        Launched Pryvora — a self-hosted personal management platform. 
+                        Also drinking way too much coffee and overengineering everything.
+                    </p>
+                    <div class="timeline-tech">
+                        <span class="tech-tag">Python ML</span>
+                        <span class="tech-tag">AI/LLMs</span>
+                        <span class="tech-tag">n8n</span>
+                        <span class="tech-tag">Symfony</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="contact-text">
+                Got an interesting project? Want to discuss trading systems or AI? 
+                Or maybe you just figured out why your Docker container won't start and want to celebrate?
+                <br>Either way, I'm here.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:hello@jakuubkoo.me" class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-info">
+                        <h3 class="contact-title">Email</h3>
+                        <p class="contact-value">hello@jakuubkoo.me</p>
+                    </div>
+                </a>
+                <a href="https://github.com/jakuubkoo" class="contact-card" target="_blank">
+                    <div class="contact-icon">🐙</div>
+                    <div class="contact-info">
+                        <h3 class="contact-title">GitHub</h3>
+                        <p class="contact-value">jakuubkoo</p>
+                    </div>
+                </a>
+                <a href="https://linkedin.com/in/jakuubkoo" class="contact-card" target="_blank">
+                    <div class="contact-icon">💼</div>
+                    <div class="contact-info">
+                        <h3 class="contact-title">LinkedIn</h3>
+                        <p class="contact-value">jakuubkoo</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <span>&copy; 2026 Jakub Holas. All rights reserved.</span>
+            <span>jakuubkoo.me</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
